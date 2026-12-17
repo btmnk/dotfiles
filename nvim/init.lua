@@ -1,0 +1,5 @@
+-- Requires Neovim 0.12+ (uses the built-in plugin manager, vim.pack)
+require("config.options")
+require("config.plugins")
+require("config.lsp")
+require("config.keymaps")

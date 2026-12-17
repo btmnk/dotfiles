@@ -1,0 +1,9 @@
+node_modules/
+
+# public repo: keep private / machine-local stuff out
+*.backup-*
+.env
+.env.*
+*_private
+*.local
+fish_variables

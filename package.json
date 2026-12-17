@@ -1,0 +1,11 @@
+{
+  "name": "dotfiles",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "bun install.ts"
+  },
+  "dependencies": {
+    "@clack/prompts": "1.9.0"
+  }
+}

@@ -1,0 +1,59 @@
+# Font
+font-family = "JetBrains Mono"
+font-size = 11
+adjust-cell-height = 15%
+
+# Window
+window-padding-x = 16
+window-padding-y = 12
+window-padding-balance = true
+window-padding-color = extend
+window-height = 40
+window-width = 140
+window-theme = ghostty
+gtk-titlebar-style = tabs
+resize-overlay = never
+scrollbar = never
+
+# Splits
+split-divider-color = #15171e
+unfocused-split-opacity = 0.75
+
+# Cursor
+cursor-style = bar
+cursor-style-blink = false
+shell-integration-features = no-cursor
+mouse-hide-while-typing = true
+
+# Clarity Dark
+background = #08090e
+foreground = #cfd3dc
+cursor-color = #6b8fb3
+cursor-text = #08090e
+selection-background = #1d2a39
+selection-foreground = #e4e7ed
+
+# black
+palette = 0=#181a21
+palette = 8=#565c6b
+# red (soft wine)
+palette = 1=#c95f70
+palette = 9=#dc7888
+# green (sage)
+palette = 2=#72a98b
+palette = 10=#8bc0a2
+# yellow (sand)
+palette = 3=#c9a06a
+palette = 11=#dcb785
+# blue (steel)
+palette = 4=#6b8fb3
+palette = 12=#88aacd
+# magenta (dusty lavender)
+palette = 5=#9a86b5
+palette = 13=#b29ecb
+# cyan (turquoise)
+palette = 6=#4fa3a8
+palette = 14=#6fbdc1
+# white
+palette = 7=#aeb4c0
+palette = 15=#e4e7ed
