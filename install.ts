@@ -55,6 +55,7 @@ const dependencies: Dependency[] = [
   { bin: "rg", pacman: "ripgrep", why: "live grep in nvim" },
   { bin: "tree-sitter", pacman: "tree-sitter-cli", why: "syntax highlighting in nvim" },
   { bin: "cc", pacman: "gcc", why: "compiling nvim treesitter parsers" },
+  { bin: "kubectl", pacman: "kubectl", why: "k alias", optional: true },
   { bin: "node", pacman: "nodejs", why: "JS based language servers", optional: true },
   { bin: "typescript-language-server", pacman: "typescript-language-server", why: "TypeScript LSP", optional: true },
   { bin: "vscode-eslint-language-server", manual: "paru -S vscode-langservers-extracted", why: "ESLint LSP", optional: true },
